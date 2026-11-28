@@ -1,0 +1,4 @@
+# Python 3.11+ (developed and tested on 3.14). sqlite3 and unittest ship with Python.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7

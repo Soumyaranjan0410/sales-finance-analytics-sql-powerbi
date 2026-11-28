@@ -1,0 +1,13 @@
+year,category,rank_in_category,product_name,units,net_sales,gross_margin_pct,share_of_category_pct,prior_year_rank
+2025,Accessories,1,Aster Mouse Plus,2085,287058.86,43.44,12.27,1
+2025,Accessories,2,Kestrel Headset Plus,2437,261346.39,29.91,11.17,6
+2025,Accessories,3,Voltra Dock Plus,1965,237174.99,40.27,10.13,3
+2025,Laptops,1,Kestrel Gaming Laptop Essential,475,414144.5,12.79,13.05,4
+2025,Laptops,2,Nimbus Gaming Laptop Plus,340,408521.06,8.5,12.88,3
+2025,Laptops,3,Kestrel Ultrabook Plus,300,394336.52,12.4,12.43,1
+2025,Monitors,1,Aster Office Monitor Plus,628,359947.44,16.76,14.77,1
+2025,Monitors,2,Kestrel Gaming Monitor Plus,653,337768.26,12.9,13.86,4
+2025,Monitors,3,Nimbus Gaming Monitor Pro,457,327493.64,21.75,13.44,9
+2025,Networking,1,Nimbus Router Plus,720,270730.78,29.37,14.38,5
+2025,Networking,2,Voltra Switch Pro,496,263924.33,27.0,14.02,1
+2025,Networking,3,Nimbus Access Point Pro,458,249304.66,30.39,13.25,8

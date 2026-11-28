@@ -1,0 +1,13 @@
+segment,region,customers,net_sales,discount_rate_pct,gross_margin_pct,share_of_total_pct,region_rank_in_segment
+E-commerce,South,37,1379981.77,5.65,24.94,4.97,1
+E-commerce,North,37,1113773.11,5.68,24.39,4.01,2
+E-commerce,West,34,852973.98,6.2,23.71,3.07,3
+E-commerce,East,23,682510.41,5.25,25.44,2.46,4
+Retail,North,47,1856193.47,2.9,26.39,6.69,1
+Retail,West,51,1575938.91,2.74,26.74,5.68,2
+Retail,South,46,1233737.45,3.01,26.95,4.45,3
+Retail,East,41,1141778.59,3.01,26.55,4.12,4
+Wholesale,West,25,5356562.87,11.91,19.84,19.31,1
+Wholesale,South,29,4658231.98,12.04,19.23,16.79,2
+Wholesale,East,22,4547367.04,12.19,18.79,16.39,3
+Wholesale,North,21,3346763.49,11.82,19.46,12.06,4

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+
+# Generated data (rebuild with: python run_all.py)
+data/raw/
+data/powerbi/
+data/*.db
+data/*.db-journal
+
+# Power BI: local report file, backups and temp files
+*.pbix
+*.pbix.bak
+*.pbit.bak
+~$*.pbix
+.pbi/
+*.abf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
